@@ -1,3 +1,9 @@
+## プロジェクト体制
+Github Projects, issues を活用したチケット製
+
+### プルリクに関して
+
+
 ## ブランチ設計
 ```mermaid
 graph TD;

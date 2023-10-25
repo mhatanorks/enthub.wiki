@@ -52,6 +52,9 @@ erDiagram
     Int uni 
     Int tako 
     Int kani 
+    Int ebi 
+    Int puni 
+    Int tokkari 
     }
   
     "Post" o|--|| "User" : "createdBy"

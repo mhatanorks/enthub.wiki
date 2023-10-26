@@ -22,20 +22,31 @@ Github Projects, issues を活用したチケット製
 
 
 ## ブランチ規則
+ブランチ戦略：GitFlowベース
+
+**mainブランチ**
+- 本番環境用のブランチ
+
+**developブランチ**
+- 開発の最新状態を保持するブランチ。ステージングも兼ねる。
+- 機能開発やバグ修正が完了したら、このブランチにマージする。
+- 最終動作確認を行い、問題がなければmainブランチにマージする。
+
+**featureブランチ**
+- 新しい機能やバグ修正を行うためのブランチ。
+- developブランチから派生させ、開発が完了したらdevelopブランチにマージする。
+> ブランチ名:`feature/<機能名><#issue番号>`(例：　`feature/auth-login/#13`)
+
 ```mermaid
 graph TD;
 
     main-本番環境-->develop-ステージング;
-    develop-ステージング-->feature/login-機能;
-    feature/login-機能-->feature/login/unit-test
-    feature/login-機能-->feature/login/auth
-    develop-ステージング-->feature/api-機能;
+    develop-ステージング-->feature/auth/#n-機能;
+    feature/auth/#n-機能-->feature/auth-login/#n
+    feature/auth/#n-機能-->feature/auth-unitTest/#n
+    develop-ステージング-->feature/api/#n-機能;
 
 ```
-- 機能ごとのブランチをつくり、その機能に関するものを集約させる
-- `develop`ブランチにマージして動作確認。
-- `develop`ブランチが問題なかったら`main`ブランチに上げて本稼働
-
 
 ## ディレクトリ構造
 ```

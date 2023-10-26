@@ -1,5 +1,7 @@
 **コントリビューターガイドライン**
 
+> 環境構築はReadmeへ
+
 ## プロジェクト体制
 Github Projects, issues を活用したチケット製
 
@@ -8,13 +10,29 @@ Github Projects, issues を活用したチケット製
 
 ## ワークフロー
 1. Issueを作成または既存のIssueを選択。
-２. ブランチを作成(ブランチ名は以下参照)
+2. ブランチを作成([ブランチ名](#ブランチ規則)は以下参照)
 3. 変更をコミット（コミットメッセージ規則）。
 4. Pull Requestを作成。
 5. コードレビューを受け、必要な変更を加え問題なければマージ。
 
 ## コードのスタイルガイド:
 使用する言語やフレームワークのスタイルガイドやリンターの設定を説明します。
+[T3 Stack](https://create.t3.gg/ja/introduction)を採用。
+
+**Nextjs 13**
+
+App Router形式。
+- [App Router公式ドキュメント](https://nextjs.org/docs/app)
+- [Page Router移行ガイド(変更点)](https://nextjs.org/docs/app/building-your-application/upgrading/app-router-migration)
+
+**tRPC**
+
+Typescriptを使ってサーバー側（今回はサーバーレス）で構築したAPIの型情報をクライアントと共有でき、型安全に開発を進められる。
+- [tRPC公式ドキュメント](https://trpc.io/docs)
+
+**Tailwind CSS**
+
+クラスの命名が億劫、色・間隔の統一、ファイル管理の手間を減らす為。
 
 
 

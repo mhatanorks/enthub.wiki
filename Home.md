@@ -34,7 +34,7 @@
 
 最低限の機能のみ実装てリリース、随時機能追加
 
-プロジェクトの進め方・詳細については[ガイドライン](https://github.com/mhatanorks/enthub/wiki/Gidelines)
+プロジェクトの進め方・詳細については[ガイドライン](https://github.com/mhatanorks/enthub/wiki/Gidelines)参照
 
 ---
 [参考](https://zenn.dev/sutamac/articles/351cb3c7ea66ba)

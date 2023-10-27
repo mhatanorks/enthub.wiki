@@ -2,12 +2,7 @@
 
 > 環境構築はReadmeへ
 
-## プロジェクト体制
-Github Projects, issues を活用したチケット製
-
-## プルリクに関して
-
-
+*詰める
 ## ワークフロー
 1. Issueを作成または既存のIssueを選択。
 2. ブランチを作成([ブランチ名](#ブランチ規則)は以下参照)
@@ -24,6 +19,7 @@ Github Projects, issues を活用したチケット製
 App Router形式。
 - [App Router公式ドキュメント](https://nextjs.org/docs/app)
 - [Page Router移行ガイド(変更点)](https://nextjs.org/docs/app/building-your-application/upgrading/app-router-migration)
+- [App Routerチュートリアル](https://nextjs.org/learn)
 
 **tRPC**
 
